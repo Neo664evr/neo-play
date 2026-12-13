@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build.sh
+!/config.example.json
+!/Sources/
+!/Sources/NeoPlay.swift
+!/Tests/
+!/Tests/check.sh
+!/Sources/Icon.swift
+!/Sources/Settings.swift

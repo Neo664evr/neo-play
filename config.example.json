@@ -1,0 +1,10 @@
+{
+  "host": "gaming-host.invalid",
+  "target": "Desktop",
+  "codec": "H.264",
+  "bitrateKbps": 20000,
+  "wiredXbox": false,
+  "backgroundGamepad": false,
+  "audioOnHost": false,
+  "muteWhenInactive": false
+}
